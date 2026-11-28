@@ -24,8 +24,10 @@ jobs:
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: |
-          npx --yes vercel@latest deploy --yes --json > deployment.txt
-          node -e "const fs=require('fs');const t=fs.readFileSync('deployment.txt','utf8');const j=t.slice(t.indexOf('{'),t.lastIndexOf('}')+1);const url=JSON.parse(j).deployment.url;require('fs').appendFileSync(process.env.GITHUB_OUTPUT,'url='+url+'\n');"
+          npx --yes vercel@latest deploy --yes > deployment.txt 2>&1
+          cat deployment.txt
+          url=$(grep -E '^[[:space:]]+(Preview|Production)[[:space:]]+https://' deployment.txt | head -n 1 | awk '{print $NF}')
+          echo "url=$url" >> "$GITHUB_OUTPUT"
 
       - name: Comment preview URL on PR
         if: github.event_name == 'pull_request'
@@ -38,5 +40,5 @@ jobs:
               owner: context.repo.owner,
               repo: context.repo.repo,
               issue_number: context.issue.number,
-              body: `Vercel PR preview: https://${process.env.PREVIEW_URL}`
+              body: `Vercel PR preview: ${process.env.PREVIEW_URL}`
             });
