@@ -1,0 +1,25 @@
+# NINA – The Beauty Boutique
+
+> Beauty salon and parlour in Bahria Town, Lahore, Pakistan. Hair, makeup, facials, nails and spa services.
+
+## Key facts
+- Address: Bahria, 134 St A, Sector C Commercial Area, Bahria Town, Lahore 53720, Pakistan
+- Phone: +92 42 37862850
+- Hours: Wednesday to Monday, 11:00 AM to 7:30 PM. Closed Tuesdays.
+- Google rating: 4.6 out of 5
+- Google Maps: https://maps.app.goo.gl/7mrquJZ4fYhmugC47
+- Prices: not published online, contact the salon.
+
+## Services
+Haircuts and styling; blow dry and blowouts; hair colouring and root touch-ups; hair treatments (keratin, protein); facials including Ultra Glow Facial; party, professional and soft glam makeup; manicure and pedicure; body waxing; head, shoulder and body massage; eyebrow services.
+
+## Booking
+Prepare a request on https://YOUR-DOMAIN.com/#book, then call +92 42 37862850. An appointment is confirmed only after the salon accepts it.
+
+## Pages
+- Home: https://YOUR-DOMAIN.com/
+- Services: https://YOUR-DOMAIN.com/#services
+- Gallery: https://YOUR-DOMAIN.com/#gallery
+- Reviews: https://YOUR-DOMAIN.com/#reviews
+- FAQ: https://YOUR-DOMAIN.com/#faq
+- Contact: https://YOUR-DOMAIN.com/#contact
